@@ -7,7 +7,7 @@ Please, join the chat for the latest updates: [https://gitter.im/eBay/UAF](https
   
 ## Motivation
 The motivation to write this wiki was coming from the growing number of questions like this:
-* How can I setup the example UAF server in my local environment for testing?
+* [How can I setup the example UAF server in my local environment for testing?](BuildingAndRunningUAFServer)
 * How can I build binaries? Web app war file? Android apk file?
 * How can I run the provided Android Test Relying Party app?
 * How to access the ASM(Authenticator Specific Module)? Is that provided with the project code?
