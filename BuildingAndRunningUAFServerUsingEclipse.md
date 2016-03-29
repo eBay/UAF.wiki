@@ -55,5 +55,8 @@ You should get the empty JSON list as a response:
 []
 ```
 
+Here is one more URL for testing in browser:
+[http://localhost:8080/fidouaf/v1/public/regRequest/TestUserNamePathParam](http://localhost:8080/fidouaf/v1/public/regRequest/TestUserNamePathParam)
+
 ## Congrats
 You have now UAF server that is running in your local.
