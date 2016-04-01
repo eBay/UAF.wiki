@@ -20,6 +20,6 @@ Both projects are also coming with the Gradle build files, so they could be buil
  
 ## Different Build Options
 - [Using the Eclipse](BuildingAndRunningUAFServerUsingEclipse)
-- Using the Maven
+- [Using the Maven](https://github.com/eBay/UAF/wiki/BuildingAndRunningUAFServerUsingMaven)
 - Using the Gradle
 - Setting up the Jenkins build
