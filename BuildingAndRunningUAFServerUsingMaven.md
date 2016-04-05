@@ -59,6 +59,8 @@ This is the directory to deploy on the local server.
 
 ## Deployment and testing
 Now you can deploy the code on the Tomcat server as a webapp.
+To get help for deployment, you can use this [link](http://www.puschitz.com/InstallingTomcat.html).
+
 If successful, you should be able to test it with the following links:
 [http://localhost:8080/fidouaf/v1/history](http://localhost:8080/fidouaf/v1/history)
 
