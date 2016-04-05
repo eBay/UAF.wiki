@@ -47,6 +47,16 @@ mvn compile
 ```
 Once done; you should see a success message similar to the one above.
 
+After that it needs to be packaged for deployment. Run the following command:
+```
+mvn package
+```
+Once done you will see the below directory created in your path
+```
+./target/fidouaf-0.0.1-SNAPSHOT/WEB-INF/
+```
+This is the directory to deploy on the local server.
+
 ## Deployment and testing
 Now you can deploy the code on the Tomcat server as a webapp.
 If successful, you should be able to test it with the following links:
