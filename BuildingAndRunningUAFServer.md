@@ -19,7 +19,7 @@ Both projects are also coming with the Gradle build files, so they could be buil
 
  
 ## Different Build Options
-- [Using the Eclipse](BuildingAndRunningUAFServerUsingEclipse)
-- Using the Maven
-- Using the Gradle
+- [Using Eclipse](BuildingAndRunningUAFServerUsingEclipse)
+- Using Maven
+- Using Gradle
 - Setting up the Jenkins build
