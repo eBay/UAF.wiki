@@ -95,6 +95,7 @@ $ mkdir ~/opt
 $ cd ~/opt
 $ wget http://mirror.switch.ch/mirror/apache/dist/tomcat/tomcat-8/v8.0.35/bin/apache-tomcat-8.0.35.tar.gz
 $ tar xvzf apache-tomcat-8.0.35.tar.gz
+$ rm apache-tomcat-8.0.35.tar.gz
 $ mv apache-tomcat-8.0.35 tomcat8
 ```
 
