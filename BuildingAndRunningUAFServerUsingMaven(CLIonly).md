@@ -336,13 +336,13 @@ If you can see the 'BUILD SUCCESS' info message at the end of the process, it me
 
 ```bash
 $ ls -l target
-drwxr-xr-x  3 Alain  staff      102 May 19 12:19 classes
-drwxr-xr-x  4 Alain  staff      136 May 19 12:19 fidouaf-0.0.1-SNAPSHOT
--rw-r--r--  1 Alain  staff  6238350 May 19 12:19 fidouaf-0.0.1-SNAPSHOT.war
-drwxr-xr-x  3 Alain  staff      102 May 19 12:19 maven-archiver
-drwxr-xr-x  3 Alain  staff      102 May 19 12:19 maven-status
-drwxr-xr-x  4 Alain  staff      136 May 19 12:19 surefire-reports
-drwxr-xr-x  3 Alain  staff      102 May 19 12:19 test-classes
+drwxr-xr-x  3 ubik  staff      102 May 19 12:19 classes
+drwxr-xr-x  4 ubik  staff      136 May 19 12:19 fidouaf-0.0.1-SNAPSHOT
+-rw-r--r--  1 ubik  staff  6238350 May 19 12:19 fidouaf-0.0.1-SNAPSHOT.war
+drwxr-xr-x  3 ubik  staff      102 May 19 12:19 maven-archiver
+drwxr-xr-x  3 ubik  staff      102 May 19 12:19 maven-status
+drwxr-xr-x  4 ubik  staff      136 May 19 12:19 surefire-reports
+drwxr-xr-x  3 ubik  staff      102 May 19 12:19 test-classes
 ```
 
 The 'target' directory contains the latest project built materials, more specifically the WAR file 'fidouaf-0.0.1-SNAPSHOT.war' that has to be deployed to the Tomcat server. Actually this WAR file was also pushed to the Maven local repository under ~/.m2 during the 'mvn install'.
@@ -355,7 +355,7 @@ Double checking the Maven local repository under ~/.m2 we can verify that the "f
 
 ```bash
 $ tree ~/.m2/repository/org/ebayopensource
-/Users/Alain/.m2/repository/org/ebayopensource
+/Users/ubik/.m2/repository/org/ebayopensource
 ├── fido-uaf-core
 │   ├── 0.0.1-SNAPSHOT
 │   │   ├── _remote.repositories
@@ -395,12 +395,12 @@ Change directory to the Tomcat server root folder, check the WAR file is present
 $ cd ~/opt/tomcat8
 
 $ ls -l webapps
-drwxr-xr-x  19 Alain  staff      646 Mar 18 20:32 ROOT
-drwxr-xr-x  55 Alain  staff     1870 Mar 18 20:32 docs
-drwxr-xr-x   7 Alain  staff      238 Mar 18 20:32 examples
--rw-r--r--   1 Alain  staff  6238350 May 19 12:23 fidouaf.war
-drwxr-xr-x   7 Alain  staff      238 Mar 18 20:32 host-manager
-drwxr-xr-x   8 Alain  staff      272 Mar 18 20:32 manager
+drwxr-xr-x  19 ubik  staff      646 Mar 18 20:32 ROOT
+drwxr-xr-x  55 ubik  staff     1870 Mar 18 20:32 docs
+drwxr-xr-x   7 ubik  staff      238 Mar 18 20:32 examples
+-rw-r--r--   1 ubik  staff  6238350 May 19 12:23 fidouaf.war
+drwxr-xr-x   7 ubik  staff      238 Mar 18 20:32 host-manager
+drwxr-xr-x   8 ubik  staff      272 Mar 18 20:32 manager
 ```
 
 _Note:_ If you rebuild the FIDO UAF application you will have to re-deploy the latest resultant WAR file. Although not mandatory for the following deployments of the 'fidouaf' WAR file, I recommend to remove the “fidouaf” folder that was previously created. Therefore after stopping the Tomcat server and before restarting it again, do a recursive 'rm' of the 'fidouaf' directory.
@@ -415,13 +415,13 @@ Restart the Tomcat server to acieve the WAR file deployment:
 $ ./bin/startup.sh
 
 $ ls -l webapps
-drwxr-xr-x  19 Alain  staff      646 Mar 18 20:32 ROOT
-drwxr-xr-x  55 Alain  staff     1870 Mar 18 20:32 docs
-drwxr-xr-x   7 Alain  staff      238 Mar 18 20:32 examples
-drwxr-xr-x   4 Alain  staff      136 May 19 12:26 fidouaf
--rw-r--r--   1 Alain  staff  6238350 May 19 12:23 fidouaf.war
-drwxr-xr-x   7 Alain  staff      238 Mar 18 20:32 host-manager
-drwxr-xr-x   8 Alain  staff      272 Mar 18 20:32 manager
+drwxr-xr-x  19 ubik  staff      646 Mar 18 20:32 ROOT
+drwxr-xr-x  55 ubik  staff     1870 Mar 18 20:32 docs
+drwxr-xr-x   7 ubik  staff      238 Mar 18 20:32 examples
+drwxr-xr-x   4 ubik  staff      136 May 19 12:26 fidouaf
+-rw-r--r--   1 ubik  staff  6238350 May 19 12:23 fidouaf.war
+drwxr-xr-x   7 ubik  staff      238 Mar 18 20:32 host-manager
+drwxr-xr-x   8 ubik  staff      272 Mar 18 20:32 manager
 ```
 
 As you can verify above, the WAR file was deployed as we now have a 'fidouaf' folder (WAR file was expanded). You can verify the WAR file deployment process from the Tomcat log file. 
