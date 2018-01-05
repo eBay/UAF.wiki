@@ -13,7 +13,7 @@ The second important thing to notice is that this project depends on the fido-ua
 			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 ```
-The second one is the Java Maven project also provided. Here is it's [pom.xml](https://github.com/eBay/UAF/blob/master/fido-uaf-core/pom.xml)
+The second one is the Java Maven project also provided. Here is its [pom.xml](https://github.com/eBay/UAF/blob/master/fido-uaf-core/pom.xml)
 
 Both projects are also coming with the Gradle build files, so they could be built using the Gradle, too.
 
